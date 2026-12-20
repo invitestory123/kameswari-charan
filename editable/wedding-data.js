@@ -5,11 +5,11 @@
 
 window.WEDDING_DATA = {
   couple: {
-    bride: "Kameswari",
+    bride: "Tulasi",
     groom: "Charan",
-    brideFirst: "Kameswari",
+    brideFirst: "Tulasi",
     groomFirst: "Charan",
-    hashtag: "#KameswariWedsCharan",
+    hashtag: "#TulasiWedsCharan",
     brideFamily: "The Kanchinadham Family",
     groomFamily: "The Kothapalli Family",
   },
@@ -22,7 +22,7 @@ window.WEDDING_DATA = {
     muhurthamTimeLabel: "Muhurtham at 3:53 AM (Thu, Dec 31)",
     muhurthamISO: "2026-12-31T03:53:00+05:30",
     inviteLine1:
-      "With the divine blessings of elders, Brahmasri Kanchinadham Satyanarayana Sharma & Smt. Nagalakshmi cordially invite you and your family to the wedding muhurtham of their brother Brahmasri Kanchinadham Kodandarama Krishna Kishore Sharma & Smt. Madhavi’s only daughter, Chi. La. Sow. Sri Nagatulasi Kameswari, with Chi. Sri Charan Sharma (only son of Smt. Subbalakshmi, with the blessings of Late Kothapalli Sairam Sharma, Simhachalam).",
+      "We cordially invite you and your family to the wedding muhurtham of Brahmasri Kanchinadham Kodandarama Krishna Kishore Sharma & Smt. Madhavi’s only daughter, Chi. La. Sow. Sri Nagatulasi Kameswari, with Chi. Sri Charan Sharma (only son of Smt. Subbalakshmi, with the blessings of Late Kothapalli Sairam Sharma, Simhachalam).",
     inviteLine2:
       "Your gracious presence and blessings for the newlywed couple are our greatest gift. With best compliments from: Sri Kanchinadham Satyanarayana (Bujji) – Nagalakshmi, Munukutla Venkateswarlu – Nagamani, Yarraguntla Venkateswara Rao (Chanti) – Prabhavathi, Racharla Balakrishna – Himabindu, and family & friends.",
   },
